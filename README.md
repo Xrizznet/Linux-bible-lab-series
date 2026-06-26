@@ -1,15 +1,12 @@
-# Linux-bible-lab-series
-Hands-on projects and notes from working through The Linux Bible in my home lab.
-# Linux Bible Lab Series
+# Project 1 layout 
+This repository documents my hands-on journey through **The Linux Bible**, using my own Linux VMs to test, break, and understand concepts. I will create projects based on the concepts I learned in the book but I will not be following the chapter sequence of the book. 
 
-This repository documents my hands-on journey through **The Linux Bible**, using my own Linux VMs to test, break, and understand concepts.
+## Project Objectives
+- Using the shell and understanding syntax 
+- Moving around the filesystem
+- Working with text files
 
-## Project Index
-
-- [01 – Shell Basics](./01-shell-basics/README.md)
-- [02 – User and Permissions](./02-user-and-permissions/README.md)
-- [03 – Networking Fundamentals](./03-networking-fundamentals/README.md)
-- [04 – Services and Daemons](./04-services-and-daemons/README.md)
++
 
 Each folder contains:
 - A focused README for that topic 
